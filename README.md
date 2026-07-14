@@ -23,9 +23,7 @@ The Medical Guideline RAG System is a sophisticated AI-powered platform designed
 - Real-time Analytics: Comprehensive monitoring and PDF report generation
 - Safety-First Design: Built-in contraindication checking and drug interaction analysis
 
-## System Architecture
 
-![System Architecture](assets/System%20Architecture.svg)
 
 ## Data Statistics
 
@@ -88,39 +86,6 @@ The Medical Guideline RAG System is a sophisticated AI-powered platform designed
 - Testing: Pytest with coverage
 - Documentation: Comprehensive inline documentation
 
-## Project Structure
-
-```
-medical-guideline-rag/
-├── backend/                 # Python FastAPI backend
-│   ├── app/               # FastAPI application
-│   ├── config/            # Configuration management
-│   ├── data/              # Medical datasets
-│   ├── src/
-│   │   ├── services/      # Business logic services
-│   │   ├── models/        # Pydantic data models
-│   │   ├── utils/         # Shared utility functions
-│   │   ├── data_collection/ # Data fetching
-│   │   └── preprocessing/   # Data cleaning
-│   ├── ui/                # Legacy Streamlit UI (can be removed)
-│   ├── .venv/            # Python virtual environment
-│   ├── uv.lock            # UV lock file
-│   ├── pyproject.toml      # Python dependencies
-│   └── .env              # Environment variables
-├── frontend/                # Next.js React frontend
-│   ├── src/
-│   │   ├── app/           # Next.js App Router pages
-│   │   ├── components/     # React components
-│   │   │   └── ui/       # shadcn/ui components
-│   │   └── lib/          # Utilities and API client
-│   ├── package.json        # Node.js dependencies
-│   ├── tsconfig.json       # TypeScript configuration
-│   ├── tailwind.config.ts  # Tailwind CSS configuration
-│   └── .env.local        # Frontend environment variables
-├── assets/                # Documentation images
-├── .gitignore
-└── README.md
-```
 
 ## Local Deployment
 

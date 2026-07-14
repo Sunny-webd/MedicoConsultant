@@ -183,42 +183,7 @@ npm run dev
 - API Documentation: http://localhost:8000/docs
 - Health Check: http://localhost:8000/health
 
-## API Endpoints
 
-### Medical Consultation
-- POST /advise - Complete medical consultation with AI advice
-- POST /advise/html - Medication advice with HTML formatting
-- GET /search_drugs - Search for drug names in database
-- GET /drug_info/{drug_name} - Drug information lookup
-- POST /drug-interactions - Drug interaction analysis
-
-### System Monitoring
-- GET /health - System health check
-- GET /stats - System statistics and performance metrics
-- GET /vector-search/stats - Vector search performance data
-
-### Example API Usage
-
-```python
-import requests
-
-# Medical consultation
-consultation_data = {
-    "patient_info": {
-        "age": 45,
-        "gender": "F",
-        "weight": 70,
-        "height": 165,
-        "medical_conditions": ["diabetes", "hypertension"]
-    },
-    "current_medications": ["metformin", "lisinopril"],
-    "symptoms": ["fatigue", "dizziness"],
-    "consultation_reason": "Medication review and symptom assessment"
-}
-
-response = requests.post("http://localhost:8000/advise", json=consultation_data)
-medical_advice = response.json()
-```
 
 ## Development and Testing
 
@@ -323,49 +288,3 @@ DEEPSEEK_API_KEY=your_api_key
 LLM_MODEL=deepseek-chat
 ```
 
-## Safety and Compliance
-
-### Medical Safety Features
-- Contraindication Checking: Automatic safety screening
-- Drug Interaction Analysis: Comprehensive interaction database
-- Age-Appropriate Recommendations: Pediatric and geriatric considerations
-
-### Disclaimer
-
-Important Medical Disclaimer: This system is designed to assist healthcare professionals and provide educational information. It is not a substitute for professional medical advice, diagnosis, or treatment. Always consult qualified healthcare providers for medical decisions.
-
-## Contributing
-
-How to make contributions to improve the Medical Guideline RAG System:
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/medical-enhancement`
-3. Install development dependencies:
-   - Backend: `cd backend && uv sync --dev`
-   - Frontend: `cd frontend && npm install`
-4. Make your changes with comprehensive tests
-5. Run quality checks:
-   - Backend: `uv run pytest && uv run black . && uv run flake8`
-   - Frontend: `npm run lint && npm test`
-6. Submit a pull request with detailed medical context
-
-### Development Guidelines
-- Follow medical coding standards and terminology
-- Include comprehensive test coverage for medical logic
-- Document all medical algorithms and decision trees
-- Ensure patient safety considerations in all features
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Acknowledgments
-
-- Medical Literature: PubMed and medical research community
-- WHO Guidelines: World Health Organization health policies
-- AI Technology: Google Gemini AI, OpenAI, and Sentence Transformers
-- Open Source: FAISS, NetworkX, FastAPI, Next.js, and shadcn/ui communities
-
-## Support & Feedback
-
-If you find this project helpful, please consider starring the repository on GitHub. Feel free to open issues or discussions for feedback, feature requests, or questions.
